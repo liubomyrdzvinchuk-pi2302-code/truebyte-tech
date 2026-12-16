@@ -1,0 +1,24 @@
+{
+  "uk": {
+    "choose_type": "Вітаю! Це TrueByte Tech.\nЩо вам потрібно?",
+    "types": ["Сайт", "Інтернет-магазин", "CRM або внутрішня система", "Telegram-бот", "Щось інше"],
+    "describe": "Опишіть задачу одним повідомленням і напишіть, як з вами звʼязатися.",
+    "saved": "Дякуємо! Заявку прийнято.\nВаш код: {code}\nПеревірити статус: /status {code}",
+    "status": "Статус заявки {code}: {status}",
+    "not_found": "Заявку з таким кодом не знайдено.",
+    "too_many": "Забагато заявок підряд. Спробуйте через 10 хвилин.",
+    "help": "/start - нова заявка\n/status КОД - статус заявки",
+    "statuses": {"new": "нова", "work": "в роботі", "done": "готово", "spam": "відхилена"}
+  },
+  "en": {
+    "choose_type": "Hi! This is TrueByte Tech.\nWhat do you need?",
+    "types": ["Website", "Online store", "CRM or internal system", "Telegram bot", "Something else"],
+    "describe": "Describe the task in one message and tell us how to contact you.",
+    "saved": "Thank you! We got your request.\nYour code: {code}\nCheck the status: /status {code}",
+    "status": "Request {code}: {status}",
+    "not_found": "No request with this code.",
+    "too_many": "Too many requests in a row. Please try again in 10 minutes.",
+    "help": "/start - new request\n/status CODE - request status",
+    "statuses": {"new": "new", "work": "in progress", "done": "done", "spam": "declined"}
+  }
+}
