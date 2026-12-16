@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrueByte Tech</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="logo" href="index.html">TrueByte<b>.</b>Tech</a>
+    <div class="lang">
+      <button data-lang="uk">UA</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </nav>
+
+  <main class="status-page">
+    <div class="box box-narrow">
+      <h2>Track your request</h2>
+      <p class="lead">Enter the code you got after sending your request.</p>
+      <form id="status-form">
+        <label>Request code<input name="code" required maxlength="20" autocomplete="off"></label>
+        <button class="btn">Check status</button>
+      </form>
+      <ol class="timeline">
+        <li data-status="new">Received</li>
+        <li data-status="work">In progress</li>
+        <li data-status="done">Done</li>
+      </ol>
+      <p class="status-note" id="note"></p>
+    </div>
+  </main>
+  <script src="js/lang.js"></script>
+  <script src="js/status.js"></script>
+</body>
+</html>

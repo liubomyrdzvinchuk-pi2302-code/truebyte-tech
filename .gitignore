@@ -1,0 +1,5 @@
+secret.py
+bot/data/
+__pycache__/
+*.pyc
+.DS_Store
